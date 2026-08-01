@@ -1,4 +1,4 @@
-## 📝 To-Do List - Just do it.
+# 📝 To-Do List - Just do it.
 
 Um aplicativo simples e intuitivo de gerenciamento de tarefas, desenvolvido com Angular, Bulma e JSON Server, com o objetivo de ajudar o usuário a organizar suas atividades diárias de forma prática e eficiente.
 
@@ -6,92 +6,92 @@ Um aplicativo simples e intuitivo de gerenciamento de tarefas, desenvolvido com 
 
 ## 🚀 Funcionalidades
 
-➕ Adicionar novas tarefas
-
-📋 Listar tarefas cadastradas
-
-✅ Marcar tarefas como concluídas
-
-🗂️ Página exclusiva para tarefas concluídas
-
-🧭 Navegação entre páginas (Home, Concluídas, Sobre)
-
-💾 Integração com JSON Server para simular persistência de dados
-
-🎨 Interface moderna e responsiva com Bulma
+- ➕ Adicionar novas tarefas
+- 📋 Listar tarefas cadastradas
+- ✅ Marcar tarefas como concluídas
+- 🗂️ Página exclusiva para tarefas concluídas
+- 🧭 Navegação entre páginas (Home, Concluídas, Sobre)
+- 💾 Integração com JSON Server para simular persistência de dados
+- 🎨 Interface moderna e responsiva com Bulma
 
 ---
 
-## 🧠 Tecnologias Utilizadas
+## 🧠 Tecnologias utilizadas
 
-• Angular	Framework: Principal para criação dos componentes e lógica da aplicação
-
-• TypeScript: Linguagem utilizada para tipagem e organização do código
-
-• HTML5 / CSS3:	Estrutura e estilização da aplicação
-
-• Bulma CSS Framework:	Framework CSS utilizado para o layout responsivo
-
-• JSON Server: API fake utilizada para armazenar as tarefas
+- **Angular Framework** — principal para criação dos componentes e lógica da aplicação
+- **TypeScript** — linguagem utilizada para tipagem e organização do código
+- **HTML5 / CSS3** — estrutura e estilização da aplicação
+- **Bulma CSS Framework** — framework CSS utilizado para o layout responsivo
+- **JSON Server** — API fake utilizada para armazenar as tarefas
 
 ---
 
-## ⚙️ Como Executar o Projeto
+## ⚙️ Como executar o projeto
 
-1️⃣ Clonar o repositório:
+1️⃣ Clone o repositório:
+```bash
 git clone https://github.com/estevamwiu/to-do-list-angular.git
+```
 
-2️⃣ Instalar as dependências:
+2️⃣ Instale as dependências:
+```bash
 cd to-do-list-angular
 npm install
+```
 
-3️⃣ Iniciar o servidor JSON (em outro terminal):
+3️⃣ Inicie o servidor JSON (em outro terminal):
+```bash
 npx json-server --watch db.json --port 3000
+```
 
-4️⃣ Rodar o projeto Angular:
+4️⃣ Rode o projeto Angular:
+```bash
 ng serve
+```
 
-5️⃣ Acessar no navegador:
-http://localhost:4200/
+5️⃣ Acesse no navegador: [http://localhost:4200/](http://localhost:4200/)
 
 ---
 
-## 📁 Estrutura do Projeto
+## 📁 Estrutura do projeto
 
-📂 to-do-list-angular
+```
+to-do-list-angular/
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── app.module.ts
+│   ├── assets/
+│   └── index.html
+├── db.json
+├── angular.json
+├── package.json
+└── README.md
+```
 
- ┣ 📂 src
- 
- ┃ ┣ 📂 app
- 
- ┃ ┃ ┣ 📂 components
- 
- ┃ ┃ ┣ 📂 pages
- 
- ┃ ┃ ┣ 📂 services
- 
- ┃ ┃ ┗ app.module.ts
- 
- ┃ ┣ 📂 assets
- 
- ┃ ┗ index.html
- 
- ┣ db.json
- 
- ┣ angular.json
- 
- ┣ package.json
- 
- ┗ README.md
+---
 
- ---
+## 🧩 Melhorias futuras
 
-## 🧩 Melhorias Futuras
+- 🔔 Sistema de notificação de tarefas pendentes
+- 📅 Organização por data e prioridade
+- 💡 Login e autenticação de usuários
+- ☁️ Integração com backend real (Firebase ou Node.js)
 
-🔔 Sistema de notificação de tarefas pendentes
+---
 
-📅 Organização por data e prioridade
+## 📬 Contato
 
-💡 Login e autenticação de usuários
+- GitHub: @estevamwiu
+- LinkedIn: https://www.linkedin.com/in/estevamwiu/
+- E-mail: williamestevam@outlook.com
 
-☁️ Integração com backend real (Firebase ou Node.js)
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
+
+---
+
+⭐ Se você gostou deste projeto, deixe uma estrela no repositório!
